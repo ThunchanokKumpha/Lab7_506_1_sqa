@@ -19,7 +19,7 @@ class C_DCtest {
             Arguments.arguments(null, 0),           // TC01: nums = null
             Arguments.of(new int[]{}, 0),           // TC02: nums = []
             Arguments.of(new int[]{1, 1, 1, 2, 2}, 2),  // TC03: nums = [1,1,1,2,2]
-            Arguments.of(new int[]{0,1,1,1,2,2,3}, 2)
+            Arguments.of(new int[]{0,1,1,1,2,2,3}, 2) // TC04: nums = [0,1,1,1,2,2,3]
            
         );
     }
